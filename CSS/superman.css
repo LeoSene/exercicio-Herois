@@ -1,0 +1,31 @@
+* {
+    font-family: "Anton SC", serif;
+}
+.vermelho {
+    display: flex;
+    width: 100%;
+    height: 200px;
+    border: solid 2px black;
+    border-radius: 5px;
+}
+.logo_superman {
+    margin-left: 72rem;
+}
+.azul {
+    width: 100%;
+    height: 800px;
+    background-image: url(../Images/super_bg.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: solid 2px black;    
+}
+h3 {
+    filter: opacity(0%);
+}
+h3:hover {
+    background-color: rgba(0, 0, 0, 0.397);
+    color: rgb(211, 1, 1);
+    transition: 1s;
+    font-weight:30;
+    filter: opacity(100%);
+}
